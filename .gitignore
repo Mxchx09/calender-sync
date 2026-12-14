@@ -1,0 +1,22 @@
+# --- Zugangsdaten: NIE committen ---
+config.json
+credentials.json
+client_secret*.json
+token.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Logs ---
+*.log
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "server": "SERVER.webuntis.com",
+  "school": "SCHULNAME",
+  "username": "dein.untis.benutzer",
+  "password": "dein-passwort",
+
+  "calendar_name": "Stundenplan",
+  "event_title": "Schule",
+  "timezone": "Europe/Vienna",
+  "days_back": 1,
+  "days_ahead": 21
+}
