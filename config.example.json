@@ -1,6 +1,6 @@
 {
-  "server": "SERVER.webuntis.com",
-  "school": "SCHULNAME",
+  "server": "htl1-innsbruck.webuntis.com",
+  "school": "htl1-innsbruck",
   "username": "dein.untis.benutzer",
   "password": "dein-passwort",
 
@@ -8,5 +8,16 @@
   "event_title": "Schule",
   "timezone": "Europe/Vienna",
   "days_back": 1,
-  "days_ahead": 21
+  "days_ahead": 21,
+
+  "trip": {
+  "enabled": true,
+  "from": "Innsbruck Hbf",
+  "to": "Wörgl Hbf",
+  "home": "Wörgl, Birkenweg",
+  "title_to": "Wörgl",
+  "min_after": 15,
+  "transfer_minutes": 2,
+  "candidates": 6
+},
 }
